@@ -1,0 +1,47 @@
+<footer class="siteFooter">
+  <div class="container">
+    <div class="footerGrid">
+      <div class="foot">
+        <div class="footTitle">
+          <img class="logoImg" src="{{ '/assets/images/logo.svg' | relative_url }}" alt="" width="30" height="30" aria-hidden="true">
+          <strong>{{ site.title }}</strong>
+        </div>
+        <p>A structured engineering reference for open web monetization standards, streaming micropayments, and sustainable publishing models.</p>
+        <div class="footLinks">
+          <a href="{{ '/' | relative_url }}">Home</a>
+          <a href="{{ '/#tracks' | relative_url }}">Tracks</a>
+          <a href="{{ '/#standards' | relative_url }}">Standards</a>
+          <a href="{{ '/#guides' | relative_url }}">Guides</a>
+          <a href="{{ '/#patterns' | relative_url }}">Patterns</a>
+        </div>
+      </div>
+
+      <div class="foot">
+        <div class="footTitle"><strong>Standards &amp; Specs</strong></div>
+        <p>Browser APIs, wallet addresses, and cross-currency settlement layers.</p>
+        <div class="footLinks">
+          <a href="{{ '/standards/web-monetization-api/' | relative_url }}">Web Monetization API</a>
+          <a href="{{ '/standards/open-payments-pointers/' | relative_url }}">Open Payments</a>
+          <a href="{{ '/standards/interledger-protocol/' | relative_url }}">Interledger (ILP)</a>
+          <a href="{{ '/standards/web-payments-api/' | relative_url }}">Payment Request API</a>
+        </div>
+      </div>
+
+      <div class="foot">
+        <div class="footTitle"><strong>Sibling Ecosystem</strong></div>
+        <p>Web monetization pairs open browser payment rails with modern web and mobile architecture.</p>
+        <div class="footLinks">
+          <a href="https://webapplications.ca" rel="noopener">WebApplications.ca</a>
+          <a href="https://buildapps.ca" rel="noopener">BuildApps.ca</a>
+          <a href="{{ '/guides/link-tag-setup/' | relative_url }}">Quickstart Setup</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <span>© <span id="year"></span> {{ site.title }}</span>
+      <span>•</span>
+      <span>Standards → Guides → Patterns</span>
+    </div>
+  </div>
+</footer>

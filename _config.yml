@@ -1,0 +1,51 @@
+title: WebMonetization.ca
+description: Open web payments, explained.
+url: "https://webmonetization.ca"
+baseurl: ""
+markdown: kramdown
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+permalink: pretty
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+collections:
+  standards:
+    output: true
+    permalink: /standards/:name/
+  guides:
+    output: true
+    permalink: /guides/:name/
+  patterns:
+    output: true
+    permalink: /patterns/:name/
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+  - scope:
+      path: ""
+      type: standards
+    values:
+      layout: article
+      collection_label: Protocol & Standard
+  - scope:
+      path: ""
+      type: guides
+    values:
+      layout: article
+      collection_label: Implementation Guide
+  - scope:
+      path: ""
+      type: patterns
+    values:
+      layout: article
+      collection_label: Monetization Pattern

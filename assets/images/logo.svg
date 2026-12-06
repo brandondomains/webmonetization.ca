@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="wmGrad" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="52%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="wmCoin" x1="12" y1="10" x2="28" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#FEF3C7" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="36" height="36" rx="10" fill="url(#wmGrad)"/>
+  <rect x="2.5" y="2.5" width="35" height="35" rx="9.5" stroke="#FFFFFF" stroke-opacity="0.28"/>
+  <!-- Streaming payment pulse arcs + open coin node -->
+  <path d="M11 15.5C15.5 11.5 24.5 11.5 29 15.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.92"/>
+  <path d="M11 24.5C15.5 28.5 24.5 28.5 29 24.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.92"/>
+  <circle cx="20" cy="20" r="5.2" fill="url(#wmCoin)"/>
+  <circle cx="20" cy="20" r="2.1" fill="#059669"/>
+</svg>
